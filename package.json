@@ -1,0 +1,12 @@
+{
+  "name": "sky-dominance-ws",
+  "version": "1.0.0",
+  "description": "SKY DOMINANCE 100% free cross-play WebSocket multiplayer server for Render",
+  "main": "server.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.js"
+  }
+}
